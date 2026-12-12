@@ -37,7 +37,7 @@ html,body{height:100%;background:#0b0b0e;overflow:hidden;font-family:system-ui,s
 {
 const N=20,DUR=5500,st=document.getElementById('st'),bars=document.getElementById('bars'),ct=document.getElementById('ct'),pp=document.getElementById('pp'),hint=document.getElementById('hint');
 const imgs=[];
-for(let i=1;i<=N;i++){const im=new Image();im.src=''+String(i).padStart(2,'0')+'.jpg';im.alt='Torino Wrapped 2026, página '+i;im.draggable=false;st.insertBefore(im,bars);imgs.push(im);}
+for(let i=1;i<=N;i++){const im=new Image();im.src=''+String(i).padStart(2,'0')+'.jpg?v=20261212b';im.alt='Torino Wrapped 2026, página '+i;im.draggable=false;st.insertBefore(im,bars);imgs.push(im);}
 bars.innerHTML=Array.from({length:N},()=>'<div><i></i></div>').join('');
 const fills=[...bars.querySelectorAll('i')];
 let cur=0,t0=0,elapsed=0,paused=false,hold=false,raf=0;
